@@ -1,0 +1,22 @@
+﻿# Compiled files
+*.o
+*.obj
+*.exe
+/evac
+/build/
+
+# Simulation results
+comparison.csv
+
+# IDE files
+.vscode/
+.idea/
+.vs/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.*
