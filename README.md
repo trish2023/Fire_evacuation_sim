@@ -124,3 +124,10 @@ The results are exported to comparison.csv and include:
 This simulator is intended for educational and experimental
 purposes and should not be used for real-world building
 safety certification.
+
+
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/edffac9d-260a-4435-85f9-191f8cec6060" />
+
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/8c3cae40-e80b-4309-9c18-df433209af67" />
+
+
